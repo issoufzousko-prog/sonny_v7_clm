@@ -1,0 +1,12 @@
+{
+    "vocab_size": 50260,
+    "max_seq_len": 512,
+    "d_model": 512,
+    "num_heads": 8,
+    "num_groups": 2,
+    "num_layers": 15,
+    "dropout": 0.1,
+    "d_latent": 128,
+    "window_size": 256,
+    "num_sinks": 4
+}
